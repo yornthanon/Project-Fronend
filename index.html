@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Information For Students</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="layout">
+      <form id="studentForm" novalidate>
+  <div>
+    <h3>Enter Your Full Name</h3>
+    <input type="text" id="name" placeholder="Enter your name" />
+    <span class="error" id="nameError"></span>
+  </div>
+  <div>
+    <h3>Enter Your Age</h3>
+    <input type="number" id="age" placeholder="Enter your age" />
+    <span class="error" id="ageError"></span>
+  </div>
+  <div>
+    <h3>Enter Your Email</h3>
+    <input type="email" id="email" placeholder="Enter your email" />
+    <span class="error" id="emailError"></span>
+  </div>
+  <div>
+    <h3>Enter Your Phone Number</h3>
+    <input type="tel" id="phone" placeholder="Enter your phone number" />
+    <span class="error" id="phoneError"></span>
+  </div>
+  <div>
+    <h3>Enter Your Address</h3>
+    <input type="text" id="address" placeholder="Enter your address" />
+    <span class="error" id="addressError"></span>
+  </div>
+  <div>
+    <h3>Enter Your Date of Birth</h3>
+    <input type="date" id="dob" />
+    <span class="error" id="dobError"></span>
+  </div>
+  <div>
+    <h3>Enter Your Gender</h3>
+    <label><input type="radio" name="gender" value="Male" /> Male</label>
+    <label><input type="radio" name="gender" value="Female" /> Female</label>
+    <label><input type="radio" name="gender" value="Other" /> Other</label>
+    <span class="error" id="genderError"></span>
+  </div>
+  <div>
+    <h3>Select Your Major</h3>
+    <select id="major">
+      <option value="Computer Science">Computer Science</option>
+      <option value="Business">Business</option>
+      <option value="Engineering">Engineering</option>
+      <option value="Arts">Arts</option>
+    </select>
+  </div>
+  <div>
+    <h3>Enter Your Year</h3>
+    <input type="number" id="year" placeholder="Enter your year" />
+    <span class="error" id="yearError"></span>
+  </div>
+ <div class="buttons">
+  <button type="submit" id="submitBtn">Submit</button>
+  <button type="button" id="cancelBtn" style="display:none">Cancel</button>
+</div>
+</form>
+
+      <div id="layout-table">
+        <h2>Student Information Table</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Id</th>
+              <th>Name</th>
+              <th>Age</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Address</th>
+              <th>DOB</th>
+              <th>Gender</th>
+              <th>Major</th>
+              <th>Year</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

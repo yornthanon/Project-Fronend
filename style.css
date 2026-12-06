@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+}
+
+#layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+#studentForm {
+    flex: 0 0 320px;
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#studentForm h3 {
+    margin: 14px 0 6px;
+    font-size: 15px;
+}
+
+#studentForm input[type="text"],
+#studentForm input[type="number"],
+#studentForm input[type="email"],
+#studentForm input[type="tel"],
+#studentForm input[type="date"],
+#studentForm select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#studentForm label {
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+#studentForm button {
+    margin-top: 8px;
+    padding: 10px 20px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#studentForm button:hover {
+    background: #1d4ed8;
+}
+
+#layout-table {
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+#layout-table h2 {
+    margin: 0 0 12px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap;
+}
+
+.table thead th {
+    background: #2563eb;
+    color: #fff;
+    font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+    background: #f6f8fb;
+}
+
+.table tbody tr:hover {
+    background: #e8f0fe;
+}
+.error {
+  display: block;
+  margin-top: 4px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+#studentForm input.invalid {
+  border-color: #dc2626;
+}
+.buttons { display: flex; gap: 8px; }
+
+#studentForm #cancelBtn { background: #6b7280; }
+#studentForm #cancelBtn:hover { background: #4b5563; }
+
+.delete-btn {
+  padding: 6px 12px;
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.delete-btn:hover { background: #b91c1c; }
